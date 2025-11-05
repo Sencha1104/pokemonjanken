@@ -1,0 +1,229 @@
+@media (min-width:750px) {
+    body{
+        margin:0;
+        padding:0;
+        text-align:center;
+        font-size: 32px;
+    }
+
+    header{
+        background-color: #fff;
+        text-align: center;
+        border-bottom: 20px solid;
+        border-image: linear-gradient(to right, #ff8888, #ffff88, #88ff88, #88ffff, #8888ff, #ff88ff, #ff8888) 1;
+    }
+
+    p{
+        font-size:200%;
+        text-align: center;
+        border-bottom:1px solid #fff;
+        height:200px;
+    }
+
+    div#pc , div#you{
+        margin: 20px;
+        display: flex;
+        justify-content: center;
+        height: 200px;
+    }
+
+    div#pc div {
+        width: 200px;
+        background-color: white;
+        border-radius: 20px;
+        color: white;
+        font-weight: 1000;
+        font-size: 72px;
+    }
+
+    div#you div {
+        margin:auto 20px;
+        width: 200px;
+        height: 200px;
+        background-color: white;
+        border-radius: 20px;
+        color: white;
+        font-weight: 1000;
+        font-size: 72px;
+        border: black 2px solid;
+    }
+
+    img {
+        mix-blend-mode: multiply;
+        margin: 20px;
+    }
+
+    div p {
+        margin: 0;
+    }
+
+    h1 {
+        margin: 0;
+        font-size: 40px;
+    }
+
+    div h2 {
+        margin: 20px;
+    }
+
+    div#result {
+        display: flex;
+        justify-content: center;
+    }
+
+    div#button {
+        background-color: #5555ff;
+        color: white;
+        font-weight: bolder;
+        font-size: large;
+        width: 100px;
+        border-radius: 10px;
+        margin-left: 20px;
+        height:40px;
+    }
+
+    .container {
+        display: flex;
+        justify-content: center;
+        mix-blend-mode: multiply;
+        align-items: center;
+    }
+
+    main {
+        display: flex;
+        justify-content: center;
+    }
+
+    .text_type {
+        display: none;
+    }
+
+    div.horicon {
+        width: calc(100% - 100px);
+        height: 100px;
+    }
+
+    .horicon h1 {
+        bottom: 0;
+        margin: 20px auto;
+        height: 60px;
+    }
+}
+body{
+    margin:0;
+    padding:0;
+    text-align:center;
+    font-size: 32px;
+}
+
+header{
+    background-color: #fff;
+    text-align: center;
+    border-bottom: 20px solid;
+    border-image: linear-gradient(to right, #ff8888, #ffff88, #88ff88, #88ffff, #8888ff, #ff88ff, #ff8888) 1;
+}
+@media (max-width:750px) {
+
+    div#pc {
+        margin: 20px;
+        display: flex;
+        justify-content: center;
+        height: 200px;
+    }
+    div#you{
+        width: calc(100% - 40px);
+        margin: 20px;
+        height: 200px;
+    }
+
+    div#pc div {
+        width: 200px;
+        background-color: white;
+        border-radius: 20px;
+        color: white;
+        font-weight: 1000;
+        font-size: 72px;
+    }
+
+    p.text_type {
+        color: black;
+        font-size: medium;
+        margin: 0 auto 0 20px;
+        font-size: larger;
+    }
+
+    .type_but {
+        margin-bottom: 20px;
+        height: 60px;
+        background-color: white;
+        border-radius: 20px;
+        border: black 2px solid;
+        display: flex;
+        justify-content: left;
+    }
+
+    img {
+        mix-blend-mode: multiply;
+        margin: 20px;
+    }
+
+    div p {
+        margin: 0;
+    }
+
+    h1 {
+        margin: 0;
+        font-size: 20px;
+    }
+
+    div h2 {
+        margin: 20px;
+    }
+
+    div#result {
+        display: block;
+        text-align: center;
+    }
+
+    div#button {
+        background-color: #5555ff;
+        color: white;
+        font-weight: bolder;
+        font-size: large;
+        width: 100px;
+        border-radius: 10px;
+        margin-left: 20px;
+        height:40px;
+    }
+
+    .container {
+        display: flex;
+        justify-content: center;
+        mix-blend-mode: multiply;
+        align-items: center;
+    }
+
+    main {
+        display: flex;
+        justify-content: center;
+    }
+
+    div.horicon {
+        width: calc(100% - 100px);
+        height: 100px;
+    }
+
+    .horicon h1 {
+        bottom: 0;
+        margin: 32px auto 40px auto;
+        height: 20px;
+    }
+
+    #result #button {
+        margin-left: calc(50% - 50px);
+    }
+
+    .content {
+        width: 100%;
+    }
+}
